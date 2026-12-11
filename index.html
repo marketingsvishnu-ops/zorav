@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SportsZone - Sports Blog</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+header {
+    background: #101c35;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff5722;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff5722;
+}
+
+.hero {
+    min-height: 400px;
+    background: linear-gradient(90deg, #101c35dd, #101c3544),
+    url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1600')
+    center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 8%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff5722;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.container {
+    width: 84%;
+    margin: 50px auto;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 25px;
+    border-left: 5px solid #ff5722;
+    padding-left: 12px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.category {
+    background: #101c35;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000012;
+    transition: 0.3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-content span {
+    color: #ff5722;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.blog-content h3 {
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.blog-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: #ff5722;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.newsletter {
+    background: #101c35;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.newsletter h2 {
+    margin-bottom: 15px;
+}
+
+.newsletter input {
+    padding: 13px;
+    width: 250px;
+    max-width: 90%;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.newsletter button {
+    padding: 13px 22px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #080f20;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SPORTSZONE</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Sports</a>
+        <a href="#blogs">Blog</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to the World of Sports</h1>
+    <p>Latest sports news, match highlights, player stories and expert opinions.</p>
+    <a href="#blogs" class="btn">Explore Articles</a>
+</section>
+
+<div class="container" id="categories">
+    <h2 class="section-title">Sports Categories</h2>
+
+    <div class="categories">
+        <div class="category">⚽ Football</div>
+        <div class="category">🏏 Cricket</div>
+        <div class="category">🏀 Basketball</div>
+        <div class="category">🎾 Tennis</div>
+        <div class="category">🥊 Boxing</div>
+    </div>
+</div>
+
+<div class="container" id="blogs">
+    <h2 class="section-title">Latest Sports Articles</h2>
+
+    <div class="blog-grid">
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="Football stadium">
+            <div class="blog-content">
+                <span>FOOTBALL</span>
+                <h3>The Exciting World of Football</h3>
+                <p>Discover the passion, tactics and incredible moments that make football the world's most popular sport.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800" alt="Cricket">
+            <div class="blog-content">
+                <span>CRICKET</span>
+                <h3>Cricket: A Game of Strategy</h3>
+                <p>Explore cricket's exciting formats, legendary players and unforgettable sporting moments.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800" alt="Basketball">
+            <div class="blog-content">
+                <span>BASKETBALL</span>
+                <h3>Basketball Skills and Training</h3>
+                <p>Learn about shooting, teamwork, fitness and the skills needed to become a better basketball player.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=800" alt="Tennis">
+            <div class="blog-content">
+                <span>TENNIS</span>
+                <h3>The Beauty of Tennis</h3>
+                <p>Discover tennis techniques, major tournaments and the dedication behind professional tennis.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=800" alt="Boxing">
+            <div class="blog-content">
+                <span>BOXING</span>
+                <h3>Boxing: Strength and Discipline</h3>
+                <p>Understand the importance of fitness, discipline and technique in the sport of boxing.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800" alt="Athletics">
+            <div class="blog-content">
+                <span>ATHLETICS</span>
+                <h3>Running Towards Greatness</h3>
+                <p>Explore running, endurance, athletic performance and the mindset of champions.</p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+    </div>
+</div>
+
+<section class="newsletter" id="contact">
+    <h2>Subscribe to Our Sports Newsletter</h2>
+    <p>Get sports stories and updates delivered to your inbox.</p>
+
+    <form id="newsletterForm">
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<footer>
+    <p>© 2026 SportsZone. All Rights Reserved.</p>
+    <p>Passion for Sports | Powered by SportsZone</p>
+</footer>
+
+<script>
+document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+
+    document.getElementById("message").textContent =
+        "Thank you for subscribing: " + email;
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
